@@ -45,7 +45,11 @@ def to_passport_medicine(
         tablets_a_day=tablets,
         amount_a_day=safety_check.amount_a_day(medicine.strength, tablets),
         since=medicine.starts_on,
-        until=medicine.stopped_at.date() if medicine.stopped_at else medicine.ends_on,
+        until=(
+            medicine.stopped_at.astimezone(schedule.get_settings().timezone).date()
+            if medicine.stopped_at
+            else medicine.ends_on
+        ),
         is_current=is_current,
         hospital=paper.hospital if paper else "",
         doctor_name=paper.doctor_name if paper else "",

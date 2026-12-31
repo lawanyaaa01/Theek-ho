@@ -1,11 +1,13 @@
 import asyncio
-from datetime import datetime, time, timedelta
+from collections import Counter
+from datetime import UTC, date, datetime, time, timedelta
+from uuid import uuid4
 
 from sqlalchemy import update
 
 from app.db import get_session_factory
 from app.models import FoodTiming, Medicine, Slot, utc_now
-from app.services import schedule
+from app.services import passport, schedule
 
 MEALS = schedule.MealTimes(time(8), time(13), time(21))
 
@@ -16,6 +18,24 @@ def set_time(monkeypatch, hour: int, minute: int = 0) -> datetime:
     now = schedule.local_now().replace(hour=hour, minute=minute, second=0, microsecond=0)
     monkeypatch.setattr(schedule, "local_now", lambda: now)
     return now
+
+
+def test_stopped_medicine_until_uses_local_date():
+    medicine = Medicine(
+        id=uuid4(),
+        name="Metformin",
+        strength="500 mg",
+        morning=1,
+        noon=0,
+        night=0,
+        food_timing=FoodTiming.ANY_TIME,
+        starts_on=date(2026, 12, 1),
+        stopped_at=datetime(2026, 12, 31, 18, 30, tzinfo=UTC),
+    )
+
+    row = passport.to_passport_medicine(medicine, None, Counter(), False)
+
+    assert row.until == date(2027, 1, 1)
 
 
 async def test_brand_name_is_recognised_and_stock_is_explained(sign_up):
