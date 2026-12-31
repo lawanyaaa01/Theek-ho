@@ -1,0 +1,1543 @@
+{
+  "checked_on": "2026-12-31",
+  "review_note": "Collected from the linked public pages by the developers. A pharmacist must review this file before real patients use it.",
+  "sources": {
+    "nhs_amlodipine": {
+      "name": "NHS, amlodipine",
+      "url": "https://www.nhs.uk/medicines/amlodipine/"
+    },
+    "nhs_metformin": {
+      "name": "NHS, metformin",
+      "url": "https://www.nhs.uk/medicines/metformin/"
+    },
+    "hse_metformin": {
+      "name": "HSE Ireland, metformin side effects",
+      "url": "https://www.hse.ie/medicines/metformin/side-effects-of-metformin/"
+    },
+    "nhs_coamox": {
+      "name": "NHS, co-amoxiclav",
+      "url": "https://www.nhs.uk/medicines/co-amoxiclav/"
+    },
+    "nhs_warfarin_food": {
+      "name": "NHS, warfarin food and drink",
+      "url": "https://www.nhs.uk/medicines/warfarin/advice-about-food-and-drink"
+    },
+    "nhs_warfarin": {
+      "name": "NHS, warfarin",
+      "url": "https://www.nhs.uk/medicines/warfarin/"
+    },
+    "nhs_warfarin_mix": {
+      "name": "NHS, warfarin with other medicines",
+      "url": "https://www.nhs.uk/medicines/warfarin/taking-warfarin-with-other-medicines-and-herbal-supplements/"
+    },
+    "nhs_levo": {
+      "name": "NHS, levothyroxine",
+      "url": "https://www.nhs.uk/medicines/levothyroxine/"
+    },
+    "pi_levo_calcium": {
+      "name": "Patient.info, levothyroxine and calcium",
+      "url": "https://patient.info/treatment-medication/levothyroxine-and-calcium-interaction"
+    },
+    "pi_iron_levo": {
+      "name": "Patient.info, iron and levothyroxine",
+      "url": "https://patient.info/treatment-medication/iron-and-levothyroxine-interaction"
+    },
+    "nhs_iron": {
+      "name": "NHS, ferrous sulfate",
+      "url": "https://www.nhs.uk/medicines/ferrous-sulfate/"
+    },
+    "nhs_grampian_iron": {
+      "name": "NHS Grampian, iron tablets",
+      "url": "https://www.birthingrampian.scot.nhs.uk/wp-content/uploads/2024/06/Updated-PRAMS-poster-11.12.23.pdf"
+    },
+    "hse_iron": {
+      "name": "HSE Ireland, ferrous fumarate",
+      "url": "https://www.hse.ie/medicines/ferrous-fumarate/"
+    },
+    "nhs_cipro": {
+      "name": "NHS, ciprofloxacin",
+      "url": "https://www.nhs.uk/medicines/ciprofloxacin/"
+    },
+    "rbh_cipro": {
+      "name": "Royal Berkshire NHS, ciprofloxacin",
+      "url": "https://www.royalberkshire.nhs.uk/media/od0f3zax/ciprofloxacin_dec25.pdf"
+    },
+    "cnwl_cipro": {
+      "name": "CNWL NHS, fluoroquinolone leaflet",
+      "url": "https://www.sexualhealth.cnwl.nhs.uk/media/1109/fluoroquinolone-patient-information-leaflet-dec-2023.pdf"
+    },
+    "nhs_metro": {
+      "name": "NHS, metronidazole side effects",
+      "url": "https://www.nhs.uk/medicines/metronidazole/side-effects-of-metronidazole"
+    },
+    "nhs_simva": {
+      "name": "NHS, simvastatin side effects",
+      "url": "https://www.nhs.uk/medicines/simvastatin/side-effects-of-simvastatin"
+    },
+    "nhs_simva_mix": {
+      "name": "NHS, simvastatin with other medicines",
+      "url": "https://www.nhs.uk/medicines/simvastatin/taking-simvastatin-with-other-medicines-and-herbal-supplements"
+    },
+    "mhra_simva": {
+      "name": "MHRA, simvastatin interactions",
+      "url": "https://www.gov.uk/drug-safety-update/simvastatin-updated-advice-on-drug-interactions"
+    },
+    "mhra_statins": {
+      "name": "MHRA, statin interactions",
+      "url": "https://www.gov.uk/drug-safety-update/statins-interactions-and-updated-advice-for-atorvastatin"
+    },
+    "mhra_simva_amlo": {
+      "name": "MHRA, simvastatin with amlodipine",
+      "url": "https://www.gov.uk/drug-safety-update/simvastatin-dose-limitations-with-concomitant-amlodipine-or-diltiazem"
+    },
+    "sps_clari": {
+      "name": "NHS Specialist Pharmacy Service, statins",
+      "url": "https://sps.nhs.uk/?p=93881"
+    },
+    "nhs_ibu": {
+      "name": "NHS, ibuprofen",
+      "url": "https://www.nhs.uk/medicines/ibuprofen-for-adults/"
+    },
+    "nhs_ibu_mix": {
+      "name": "NHS, ibuprofen with other medicines",
+      "url": "https://www.nhs.uk/medicines/ibuprofen-for-adults/taking-ibuprofen-with-other-medicines-and-herbal-supplements"
+    },
+    "nhs_nsaids": {
+      "name": "NHS, NSAIDs",
+      "url": "https://www.nhs.uk/medicines/nsaids"
+    },
+    "cc_telmi": {
+      "name": "Cleveland Clinic, telmisartan",
+      "url": "https://my.clevelandclinic.org/health/drugs/19978-telmisartan-tablets"
+    },
+    "msk_telmi": {
+      "name": "Memorial Sloan Kettering, telmisartan",
+      "url": "https://www.mskcc.org/cancer-care/patient-education/medications/adult/telmisartan"
+    },
+    "pi_amlo_met": {
+      "name": "Patient.info, amlodipine and metformin",
+      "url": "https://patient.info/medication-interactions/amlodipine-and-metformin-interaction"
+    },
+    "nhs_clopidogrel": {
+      "name": "NHS, clopidogrel",
+      "url": "https://www.nhs.uk/medicines/clopidogrel/"
+    },
+    "nhs_clopidogrel_mix": {
+      "name": "NHS, clopidogrel with other medicines",
+      "url": "https://www.nhs.uk/medicines/clopidogrel/taking-clopidogrel-with-other-medicines-and-herbal-supplements/"
+    },
+    "sps_clopidogrel_ppi": {
+      "name": "NHS Specialist Pharmacy Service",
+      "url": "https://sps.nhs.uk/articles/using-clopidogrel-with-proton-pump-inhibitors-ppis/"
+    },
+    "nhs_ramipril_mix": {
+      "name": "NHS, ramipril with other medicines",
+      "url": "https://www.nhs.uk/medicines/ramipril/taking-ramipril-with-other-medicines-and-herbal-supplements/"
+    },
+    "nhs_ramipril_questions": {
+      "name": "NHS, questions about ramipril",
+      "url": "https://www.nhs.uk/medicines/ramipril/common-questions-about-ramipril/"
+    },
+    "nhs_losartan": {
+      "name": "NHS, losartan",
+      "url": "https://www.nhs.uk/medicines/losartan/"
+    },
+    "nhs_prednisolone": {
+      "name": "NHS, prednisolone",
+      "url": "https://www.nhs.uk/medicines/prednisolone-tablets-and-liquid/"
+    },
+    "nhs_omeprazole_mix": {
+      "name": "NHS, omeprazole with other medicines",
+      "url": "https://www.nhs.uk/medicines/omeprazole/taking-omeprazole-with-other-medicines-and-herbal-supplements/"
+    },
+    "nhs_ibuprofen_mix2": {
+      "name": "NHS, ibuprofen with other medicines",
+      "url": "https://www.nhs.uk/medicines/ibuprofen-for-adults/taking-ibuprofen-with-other-medicines-and-herbal-supplements/"
+    }
+  },
+  "foods": [
+    {
+      "key": "dal",
+      "name": "Dal",
+      "name_hi": "दाल",
+      "also_called": [
+        "lentils"
+      ]
+    },
+    {
+      "key": "rice",
+      "name": "Rice",
+      "name_hi": "चावल",
+      "also_called": [
+        "chawal",
+        "bhaat"
+      ]
+    },
+    {
+      "key": "roti",
+      "name": "Roti",
+      "name_hi": "रोटी",
+      "also_called": [
+        "chapati",
+        "phulka"
+      ]
+    },
+    {
+      "key": "dahi",
+      "name": "Dahi",
+      "name_hi": "दही",
+      "also_called": [
+        "curd",
+        "yoghurt",
+        "yogurt",
+        "raita"
+      ]
+    },
+    {
+      "key": "palak",
+      "name": "Palak",
+      "name_hi": "पालक",
+      "also_called": [
+        "spinach",
+        "saag",
+        "palak paneer"
+      ]
+    },
+    {
+      "key": "paneer",
+      "name": "Paneer",
+      "name_hi": "पनीर",
+      "also_called": [
+        "cottage cheese",
+        "cheese"
+      ]
+    },
+    {
+      "key": "chole",
+      "name": "Chole",
+      "name_hi": "छोले",
+      "also_called": [
+        "chana",
+        "chickpeas",
+        "chhole"
+      ]
+    },
+    {
+      "key": "egg",
+      "name": "Egg",
+      "name_hi": "अंडा",
+      "also_called": [
+        "anda",
+        "omelette"
+      ]
+    },
+    {
+      "key": "banana",
+      "name": "Banana",
+      "name_hi": "केला",
+      "also_called": [
+        "kela"
+      ]
+    },
+    {
+      "key": "orange",
+      "name": "Orange",
+      "name_hi": "संतरा",
+      "also_called": [
+        "santra",
+        "orange juice"
+      ]
+    },
+    {
+      "key": "milk",
+      "name": "Milk",
+      "name_hi": "दूध",
+      "also_called": [
+        "doodh"
+      ]
+    },
+    {
+      "key": "chai",
+      "name": "Chai",
+      "name_hi": "चाय",
+      "also_called": [
+        "tea"
+      ]
+    },
+    {
+      "key": "coffee",
+      "name": "Coffee",
+      "name_hi": "कॉफ़ी",
+      "also_called": [
+        "kaapi"
+      ]
+    },
+    {
+      "key": "grapefruit",
+      "name": "Grapefruit",
+      "name_hi": "चकोतरा",
+      "also_called": [
+        "chakotra",
+        "grapefruit juice"
+      ]
+    },
+    {
+      "key": "cranberry",
+      "name": "Cranberry juice",
+      "name_hi": "क्रैनबेरी",
+      "also_called": [
+        "cranberry"
+      ]
+    },
+    {
+      "key": "lo_salt",
+      "name": "Low-sodium salt",
+      "name_hi": "लो सोडियम नमक",
+      "also_called": [
+        "salt substitute",
+        "lona",
+        "lo salt"
+      ]
+    },
+    {
+      "key": "alcohol",
+      "name": "Alcohol",
+      "name_hi": "शराब",
+      "also_called": [
+        "beer",
+        "wine",
+        "whisky",
+        "daru"
+      ]
+    }
+  ],
+  "medicines": [
+    {
+      "key": "metformin",
+      "name": "Metformin",
+      "brands": [
+        "Glycomet",
+        "Glucophage"
+      ],
+      "used_for": "Type 2 diabetes",
+      "foods": [
+        {
+          "food": "alcohol",
+          "verdict": "limit",
+          "why": "Alcohol can raise the risk of serious side effects.",
+          "source": "nhs_metformin"
+        }
+      ],
+      "effects": [
+        {
+          "label": "Feeling or being sick",
+          "region": "stomach",
+          "serious": false,
+          "source": "nhs_metformin"
+        },
+        {
+          "label": "Diarrhoea",
+          "region": "stomach",
+          "serious": false,
+          "source": "nhs_metformin"
+        },
+        {
+          "label": "Tummy pain",
+          "region": "stomach",
+          "serious": false,
+          "source": "nhs_metformin"
+        },
+        {
+          "label": "Loss of appetite",
+          "region": "stomach",
+          "serious": false,
+          "source": "nhs_metformin"
+        },
+        {
+          "label": "Food tastes different",
+          "region": "mouth",
+          "serious": false,
+          "source": "nhs_metformin"
+        },
+        {
+          "label": "Trouble breathing",
+          "region": "chest",
+          "serious": true,
+          "source": "hse_metformin"
+        },
+        {
+          "label": "Severe tiredness and feeling cold",
+          "region": "whole_body",
+          "serious": true,
+          "source": "hse_metformin"
+        },
+        {
+          "label": "A slow heartbeat",
+          "region": "chest",
+          "serious": true,
+          "source": "hse_metformin"
+        }
+      ]
+    },
+    {
+      "key": "amlodipine",
+      "name": "Amlodipine",
+      "brands": [
+        "Amlong",
+        "Amlip",
+        "Norvasc"
+      ],
+      "used_for": "High blood pressure and angina",
+      "foods": [
+        {
+          "food": "grapefruit",
+          "verdict": "avoid",
+          "why": "It can increase the chance of side effects.",
+          "source": "nhs_amlodipine"
+        },
+        {
+          "food": "alcohol",
+          "verdict": "limit",
+          "why": "It can raise the risk of low blood pressure.",
+          "source": "nhs_amlodipine"
+        }
+      ],
+      "effects": [
+        {
+          "label": "Swollen ankles, feet or legs",
+          "region": "legs",
+          "serious": false,
+          "source": "nhs_amlodipine"
+        },
+        {
+          "label": "Headache",
+          "region": "head",
+          "serious": false,
+          "source": "nhs_amlodipine"
+        },
+        {
+          "label": "Dizziness or sleepiness",
+          "region": "head",
+          "serious": false,
+          "source": "nhs_amlodipine"
+        },
+        {
+          "label": "Fast or noticeable heartbeat",
+          "region": "chest",
+          "serious": false,
+          "source": "nhs_amlodipine"
+        },
+        {
+          "label": "Warm, flushed face",
+          "region": "skin",
+          "serious": false,
+          "source": "nhs_amlodipine"
+        },
+        {
+          "label": "Tummy pain or feeling sick",
+          "region": "stomach",
+          "serious": false,
+          "source": "nhs_amlodipine"
+        },
+        {
+          "label": "Sudden, severe tummy pain that does not go away",
+          "region": "stomach",
+          "serious": true,
+          "source": "nhs_amlodipine"
+        }
+      ]
+    },
+    {
+      "key": "co_amoxiclav",
+      "name": "Amoxicillin + clavulanate",
+      "brands": [
+        "Augmentin",
+        "Clavam",
+        "Moxikind-CV"
+      ],
+      "used_for": "Bacterial infections",
+      "foods": [
+        {
+          "food": "alcohol",
+          "verdict": "limit",
+          "why": "Best avoided if this medicine makes you feel sick.",
+          "source": "nhs_coamox"
+        }
+      ],
+      "effects": [
+        {
+          "label": "Diarrhoea",
+          "region": "stomach",
+          "serious": false,
+          "source": "nhs_coamox"
+        },
+        {
+          "label": "Feeling or being sick",
+          "region": "stomach",
+          "serious": false,
+          "source": "nhs_coamox"
+        },
+        {
+          "label": "Swollen throat or tongue, or trouble breathing",
+          "region": "throat",
+          "serious": true,
+          "source": "nhs_coamox"
+        },
+        {
+          "label": "Raised, itchy rash",
+          "region": "skin",
+          "serious": true,
+          "source": "nhs_coamox"
+        },
+        {
+          "label": "Severe tummy pain",
+          "region": "stomach",
+          "serious": true,
+          "source": "nhs_coamox"
+        }
+      ],
+      "allergy_groups": [
+        "penicillins"
+      ]
+    },
+    {
+      "key": "warfarin",
+      "name": "Warfarin",
+      "brands": [
+        "Warf",
+        "Uniwarfin"
+      ],
+      "used_for": "Preventing blood clots",
+      "foods": [
+        {
+          "food": "cranberry",
+          "verdict": "avoid",
+          "why": "It can strengthen warfarin and raise the risk of bleeding.",
+          "source": "nhs_warfarin_food"
+        },
+        {
+          "food": "grapefruit",
+          "verdict": "avoid",
+          "why": "It can strengthen warfarin and raise the risk of bleeding.",
+          "source": "nhs_warfarin_food"
+        },
+        {
+          "food": "palak",
+          "verdict": "steady",
+          "why": "Its vitamin K affects warfarin. Eat about the same amount each week.",
+          "source": "nhs_warfarin_food"
+        },
+        {
+          "food": "chole",
+          "verdict": "steady",
+          "why": "Its vitamin K affects warfarin. Eat about the same amount each week.",
+          "source": "nhs_warfarin_food"
+        },
+        {
+          "food": "egg",
+          "verdict": "steady",
+          "why": "Egg yolk has vitamin K, which affects warfarin. Keep the amount steady.",
+          "source": "nhs_warfarin_food"
+        },
+        {
+          "food": "alcohol",
+          "verdict": "limit",
+          "why": "Do not drink large amounts.",
+          "source": "nhs_warfarin"
+        }
+      ],
+      "effects": []
+    },
+    {
+      "key": "levothyroxine",
+      "name": "Levothyroxine",
+      "brands": [
+        "Thyronorm",
+        "Eltroxin"
+      ],
+      "used_for": "Low thyroid",
+      "empty_stomach": true,
+      "foods": [
+        {
+          "food": "chai",
+          "verdict": "gap",
+          "why": "Caffeine and food affect how it works.",
+          "source": "nhs_levo",
+          "gap": "30 to 60 minutes after the tablet"
+        },
+        {
+          "food": "coffee",
+          "verdict": "gap",
+          "why": "Caffeine and food affect how it works.",
+          "source": "nhs_levo",
+          "gap": "30 to 60 minutes after the tablet"
+        },
+        {
+          "food": "milk",
+          "verdict": "gap",
+          "why": "Its calcium can stop the tablet being absorbed.",
+          "source": "pi_levo_calcium",
+          "gap": "at least 4 hours from the tablet"
+        },
+        {
+          "food": "dahi",
+          "verdict": "gap",
+          "why": "Its calcium can stop the tablet being absorbed.",
+          "source": "pi_levo_calcium",
+          "gap": "at least 4 hours from the tablet"
+        },
+        {
+          "food": "paneer",
+          "verdict": "gap",
+          "why": "Its calcium can stop the tablet being absorbed.",
+          "source": "pi_levo_calcium",
+          "gap": "at least 4 hours from the tablet"
+        }
+      ],
+      "effects": []
+    },
+    {
+      "key": "ferrous_sulfate",
+      "name": "Iron (ferrous sulfate)",
+      "brands": [
+        "Iron",
+        "Fefol",
+        "Ferrous sulphate"
+      ],
+      "used_for": "Low iron",
+      "empty_stomach": true,
+      "foods": [
+        {
+          "food": "chai",
+          "verdict": "gap",
+          "why": "It can reduce how much iron you absorb.",
+          "source": "nhs_grampian_iron",
+          "gap": "at least 2 hours from the tablet"
+        },
+        {
+          "food": "coffee",
+          "verdict": "gap",
+          "why": "It can reduce how much iron you absorb.",
+          "source": "nhs_grampian_iron",
+          "gap": "at least 2 hours from the tablet"
+        },
+        {
+          "food": "milk",
+          "verdict": "gap",
+          "why": "It can reduce how much iron you absorb.",
+          "source": "nhs_grampian_iron",
+          "gap": "at least 2 hours from the tablet"
+        },
+        {
+          "food": "dahi",
+          "verdict": "gap",
+          "why": "It can reduce how much iron you absorb.",
+          "source": "hse_iron",
+          "gap": "2 hours after the tablet"
+        },
+        {
+          "food": "paneer",
+          "verdict": "gap",
+          "why": "It can reduce how much iron you absorb.",
+          "source": "hse_iron",
+          "gap": "2 hours after the tablet"
+        },
+        {
+          "food": "egg",
+          "verdict": "gap",
+          "why": "It can reduce how much iron you absorb.",
+          "source": "hse_iron",
+          "gap": "2 hours after the tablet"
+        },
+        {
+          "food": "orange",
+          "verdict": "helps",
+          "why": "Vitamin C is believed to help your body absorb iron.",
+          "source": "nhs_iron"
+        }
+      ],
+      "effects": [
+        {
+          "label": "Constipation or diarrhoea",
+          "region": "stomach",
+          "serious": false,
+          "source": "nhs_iron"
+        },
+        {
+          "label": "Tummy pain",
+          "region": "stomach",
+          "serious": false,
+          "source": "nhs_iron"
+        },
+        {
+          "label": "Feeling sick",
+          "region": "stomach",
+          "serious": false,
+          "source": "nhs_iron"
+        },
+        {
+          "label": "Dark-coloured poo",
+          "region": "stomach",
+          "serious": false,
+          "source": "nhs_iron"
+        }
+      ]
+    },
+    {
+      "key": "ciprofloxacin",
+      "name": "Ciprofloxacin",
+      "brands": [
+        "Ciplox",
+        "Cifran"
+      ],
+      "used_for": "Bacterial infections",
+      "foods": [
+        {
+          "food": "milk",
+          "verdict": "gap",
+          "why": "Its calcium can stop the medicine working properly.",
+          "source": "nhs_cipro",
+          "gap": "at least 2 hours from the tablet"
+        },
+        {
+          "food": "dahi",
+          "verdict": "gap",
+          "why": "Its calcium can stop the medicine working properly.",
+          "source": "rbh_cipro",
+          "gap": "at least 2 hours from the tablet"
+        },
+        {
+          "food": "paneer",
+          "verdict": "gap",
+          "why": "Its calcium can stop the medicine working properly.",
+          "source": "nhs_cipro",
+          "gap": "at least 2 hours from the tablet"
+        }
+      ],
+      "effects": [
+        {
+          "label": "Feeling or being sick",
+          "region": "stomach",
+          "serious": false,
+          "source": "nhs_cipro"
+        },
+        {
+          "label": "Diarrhoea",
+          "region": "stomach",
+          "serious": false,
+          "source": "nhs_cipro"
+        },
+        {
+          "label": "Headache",
+          "region": "head",
+          "serious": false,
+          "source": "nhs_cipro"
+        },
+        {
+          "label": "Tendon pain or swelling, often in the ankle or calf",
+          "region": "legs",
+          "serious": true,
+          "source": "cnwl_cipro"
+        }
+      ]
+    },
+    {
+      "key": "metronidazole",
+      "name": "Metronidazole",
+      "brands": [
+        "Flagyl",
+        "Metrogyl"
+      ],
+      "used_for": "Bacterial and parasitic infections",
+      "foods": [
+        {
+          "food": "alcohol",
+          "verdict": "avoid",
+          "why": "Together they can cause sickness, stomach pain and breathing trouble. Also wait 2 days after your last tablet.",
+          "source": "nhs_metro"
+        }
+      ],
+      "effects": [
+        {
+          "label": "Feeling or being sick",
+          "region": "stomach",
+          "serious": false,
+          "source": "nhs_metro"
+        },
+        {
+          "label": "Diarrhoea",
+          "region": "stomach",
+          "serious": false,
+          "source": "nhs_metro"
+        },
+        {
+          "label": "Metallic taste or furry tongue",
+          "region": "mouth",
+          "serious": false,
+          "source": "nhs_metro"
+        }
+      ]
+    },
+    {
+      "key": "simvastatin",
+      "name": "Simvastatin",
+      "brands": [
+        "Simvotin",
+        "Zocor"
+      ],
+      "used_for": "High cholesterol",
+      "foods": [
+        {
+          "food": "grapefruit",
+          "verdict": "avoid",
+          "why": "The two interact, which can raise the risk of muscle problems.",
+          "source": "mhra_simva"
+        }
+      ],
+      "effects": [
+        {
+          "label": "Headache",
+          "region": "head",
+          "serious": false,
+          "source": "nhs_simva"
+        },
+        {
+          "label": "Dizziness",
+          "region": "head",
+          "serious": false,
+          "source": "nhs_simva"
+        },
+        {
+          "label": "Feeling sick",
+          "region": "stomach",
+          "serious": false,
+          "source": "nhs_simva"
+        },
+        {
+          "label": "Muscle pain, cramps or weakness",
+          "region": "legs",
+          "serious": true,
+          "source": "nhs_simva"
+        },
+        {
+          "label": "Severe stomach pain",
+          "region": "stomach",
+          "serious": true,
+          "source": "nhs_simva"
+        }
+      ]
+    },
+    {
+      "key": "atorvastatin",
+      "name": "Atorvastatin",
+      "brands": [
+        "Atorva",
+        "Lipitor",
+        "Storvas"
+      ],
+      "used_for": "High cholesterol",
+      "foods": [
+        {
+          "food": "grapefruit",
+          "verdict": "limit",
+          "why": "Grapefruit juice interacts with this medicine. Ask before having it.",
+          "source": "mhra_statins"
+        }
+      ],
+      "effects": []
+    },
+    {
+      "key": "ibuprofen",
+      "name": "Ibuprofen",
+      "brands": [
+        "Brufen",
+        "Ibugesic"
+      ],
+      "used_for": "Pain and swelling",
+      "foods": [],
+      "effects": [
+        {
+          "label": "Indigestion or stomach ache",
+          "region": "stomach",
+          "serious": false,
+          "source": "nhs_nsaids"
+        },
+        {
+          "label": "Feeling or being sick",
+          "region": "stomach",
+          "serious": false,
+          "source": "nhs_nsaids"
+        },
+        {
+          "label": "Diarrhoea",
+          "region": "stomach",
+          "serious": false,
+          "source": "nhs_nsaids"
+        },
+        {
+          "label": "Dizziness",
+          "region": "head",
+          "serious": false,
+          "source": "nhs_nsaids"
+        },
+        {
+          "label": "Headache",
+          "region": "head",
+          "serious": false,
+          "source": "nhs_nsaids"
+        },
+        {
+          "label": "Rash",
+          "region": "skin",
+          "serious": false,
+          "source": "nhs_nsaids"
+        },
+        {
+          "label": "Blood in pee, breathlessness or swollen ankles",
+          "region": "kidneys",
+          "serious": true,
+          "source": "nhs_nsaids"
+        }
+      ],
+      "allergy_groups": [
+        "nsaids"
+      ]
+    },
+    {
+      "key": "aspirin",
+      "name": "Aspirin",
+      "brands": [
+        "Ecosprin",
+        "Disprin"
+      ],
+      "used_for": "Pain, or preventing blood clots at a low dose",
+      "foods": [],
+      "effects": [
+        {
+          "label": "Indigestion or stomach ache",
+          "region": "stomach",
+          "serious": false,
+          "source": "nhs_nsaids"
+        },
+        {
+          "label": "Feeling or being sick",
+          "region": "stomach",
+          "serious": false,
+          "source": "nhs_nsaids"
+        },
+        {
+          "label": "Diarrhoea",
+          "region": "stomach",
+          "serious": false,
+          "source": "nhs_nsaids"
+        },
+        {
+          "label": "Dizziness",
+          "region": "head",
+          "serious": false,
+          "source": "nhs_nsaids"
+        },
+        {
+          "label": "Headache",
+          "region": "head",
+          "serious": false,
+          "source": "nhs_nsaids"
+        },
+        {
+          "label": "Rash",
+          "region": "skin",
+          "serious": false,
+          "source": "nhs_nsaids"
+        },
+        {
+          "label": "Blood in pee, breathlessness or swollen ankles",
+          "region": "kidneys",
+          "serious": true,
+          "source": "nhs_nsaids"
+        }
+      ],
+      "allergy_groups": [
+        "nsaids"
+      ]
+    },
+    {
+      "key": "telmisartan",
+      "name": "Telmisartan",
+      "brands": [
+        "Telma",
+        "Telmikind"
+      ],
+      "used_for": "High blood pressure",
+      "foods": [
+        {
+          "food": "lo_salt",
+          "verdict": "avoid",
+          "why": "Low-sodium salt often has potassium. Avoid it unless your doctor agrees.",
+          "source": "cc_telmi"
+        }
+      ],
+      "effects": [
+        {
+          "label": "Back pain",
+          "region": "back",
+          "serious": false,
+          "source": "msk_telmi"
+        },
+        {
+          "label": "Blocked or sore sinuses",
+          "region": "head",
+          "serious": false,
+          "source": "msk_telmi"
+        },
+        {
+          "label": "Diarrhoea",
+          "region": "stomach",
+          "serious": false,
+          "source": "msk_telmi"
+        },
+        {
+          "label": "Feeling faint or passing out",
+          "region": "head",
+          "serious": true,
+          "source": "msk_telmi"
+        },
+        {
+          "label": "Swollen face, lips, tongue or throat",
+          "region": "throat",
+          "serious": true,
+          "source": "msk_telmi"
+        },
+        {
+          "label": "A heartbeat that does not feel normal",
+          "region": "chest",
+          "serious": true,
+          "source": "msk_telmi"
+        }
+      ]
+    },
+    {
+      "key": "paracetamol",
+      "name": "Paracetamol",
+      "brands": [
+        "Dolo",
+        "Crocin",
+        "Calpol"
+      ],
+      "used_for": "Pain and fever",
+      "foods": [],
+      "effects": []
+    },
+    {
+      "key": "clarithromycin",
+      "name": "Clarithromycin",
+      "brands": [
+        "Claribid",
+        "Klaricid"
+      ],
+      "used_for": "Bacterial infections",
+      "foods": [],
+      "effects": []
+    },
+    {
+      "key": "clopidogrel",
+      "name": "Clopidogrel",
+      "brands": [
+        "Clopilet",
+        "Plavix",
+        "Deplatt"
+      ],
+      "used_for": "Preventing blood clots",
+      "foods": [],
+      "effects": [
+        {
+          "label": "Coughing up or vomiting blood",
+          "region": "chest",
+          "serious": true,
+          "source": "nhs_clopidogrel"
+        },
+        {
+          "label": "Bleeding in the eye",
+          "region": "head",
+          "serious": true,
+          "source": "nhs_clopidogrel"
+        },
+        {
+          "label": "Sudden bad headache with confusion or slurred speech",
+          "region": "head",
+          "serious": true,
+          "source": "nhs_clopidogrel"
+        }
+      ]
+    },
+    {
+      "key": "omeprazole",
+      "name": "Omeprazole",
+      "brands": [
+        "Omez",
+        "Losec"
+      ],
+      "used_for": "Too much stomach acid",
+      "foods": [],
+      "effects": []
+    },
+    {
+      "key": "pantoprazole",
+      "name": "Pantoprazole",
+      "brands": [
+        "Pan",
+        "Pantocid"
+      ],
+      "used_for": "Too much stomach acid",
+      "foods": [],
+      "effects": []
+    },
+    {
+      "key": "ramipril",
+      "name": "Ramipril",
+      "brands": [
+        "Cardace",
+        "Tritace"
+      ],
+      "used_for": "High blood pressure and heart protection",
+      "foods": [
+        {
+          "food": "lo_salt",
+          "verdict": "avoid",
+          "why": "Salt substitutes are high in potassium. With ramipril the level in your blood may get too high.",
+          "source": "nhs_ramipril_questions"
+        }
+      ],
+      "effects": []
+    },
+    {
+      "key": "losartan",
+      "name": "Losartan",
+      "brands": [
+        "Losar",
+        "Cozaar"
+      ],
+      "used_for": "High blood pressure",
+      "foods": [
+        {
+          "food": "lo_salt",
+          "verdict": "avoid",
+          "why": "Salt substitutes with potassium may not mix well with losartan.",
+          "source": "nhs_losartan"
+        }
+      ],
+      "effects": []
+    },
+    {
+      "key": "prednisolone",
+      "name": "Prednisolone",
+      "brands": [
+        "Wysolone",
+        "Omnacortil"
+      ],
+      "used_for": "Swelling and immune problems",
+      "foods": [],
+      "effects": [
+        {
+          "label": "Mood changes",
+          "region": "head",
+          "serious": false,
+          "source": "nhs_prednisolone"
+        },
+        {
+          "label": "Trouble sleeping",
+          "region": "head",
+          "serious": false,
+          "source": "nhs_prednisolone"
+        },
+        {
+          "label": "Headaches",
+          "region": "head",
+          "serious": false,
+          "source": "nhs_prednisolone"
+        },
+        {
+          "label": "Feeling sick",
+          "region": "stomach",
+          "serious": false,
+          "source": "nhs_prednisolone"
+        },
+        {
+          "label": "Indigestion",
+          "region": "stomach",
+          "serious": false,
+          "source": "nhs_prednisolone"
+        },
+        {
+          "label": "Eating more and putting on weight",
+          "region": "whole_body",
+          "serious": false,
+          "source": "nhs_prednisolone"
+        }
+      ]
+    },
+    {
+      "key": "diclofenac",
+      "name": "Diclofenac",
+      "brands": [
+        "Voveran",
+        "Voltaren"
+      ],
+      "used_for": "Pain and swelling",
+      "foods": [],
+      "effects": [],
+      "allergy_groups": [
+        "nsaids"
+      ]
+    },
+    {
+      "key": "spironolactone",
+      "name": "Spironolactone",
+      "brands": [
+        "Aldactone"
+      ],
+      "used_for": "Extra water in the body and heart failure",
+      "foods": [],
+      "effects": []
+    }
+  ],
+  "pairs": [
+    {
+      "medicines": [
+        "ibuprofen",
+        "warfarin"
+      ],
+      "level": "serious",
+      "why": "Together they increase the risk of bleeding.",
+      "action": "Do not combine them unless your doctor has said it is OK.",
+      "source": "nhs_warfarin_mix"
+    },
+    {
+      "medicines": [
+        "aspirin",
+        "warfarin"
+      ],
+      "level": "serious",
+      "why": "Together they increase the risk of bleeding.",
+      "action": "Do not combine them unless your doctor has said it is OK.",
+      "source": "nhs_warfarin_mix"
+    },
+    {
+      "medicines": [
+        "aspirin",
+        "ibuprofen"
+      ],
+      "level": "serious",
+      "why": "Both can hurt the stomach. Together the risk of ulcers goes up.",
+      "action": "Do not combine them without asking a doctor or pharmacist.",
+      "source": "nhs_ibu"
+    },
+    {
+      "medicines": [
+        "clarithromycin",
+        "simvastatin"
+      ],
+      "level": "serious",
+      "why": "The antibiotic raises the level of simvastatin, which can damage muscles.",
+      "action": "These should not be taken together. Call your doctor before the next dose.",
+      "source": "mhra_statins"
+    },
+    {
+      "medicines": [
+        "atorvastatin",
+        "clarithromycin"
+      ],
+      "level": "serious",
+      "why": "The antibiotic raises the level of atorvastatin, which can damage muscles.",
+      "action": "Usually avoided. Ask your doctor before the next dose.",
+      "source": "sps_clari"
+    },
+    {
+      "medicines": [
+        "amlodipine",
+        "simvastatin"
+      ],
+      "level": "ask",
+      "why": "Amlodipine raises the level of simvastatin.",
+      "action": "Doctors usually keep the simvastatin dose low. Ask if yours is right.",
+      "source": "mhra_simva_amlo"
+    },
+    {
+      "medicines": [
+        "simvastatin",
+        "warfarin"
+      ],
+      "level": "ask",
+      "why": "Simvastatin can affect warfarin.",
+      "action": "Make sure your doctor knows you take both.",
+      "source": "nhs_simva_mix"
+    },
+    {
+      "medicines": [
+        "ciprofloxacin",
+        "warfarin"
+      ],
+      "level": "ask",
+      "why": "This group of antibiotics needs care with blood thinners.",
+      "action": "Tell your doctor or pharmacist before you start.",
+      "source": "cnwl_cipro"
+    },
+    {
+      "medicines": [
+        "paracetamol",
+        "warfarin"
+      ],
+      "level": "ask",
+      "why": "Fine at a low dose. Taking a lot for several days may raise the risk of bleeding.",
+      "action": "Use the lowest dose that works, and ask if you need it for more than a few days.",
+      "source": "nhs_warfarin_mix"
+    },
+    {
+      "medicines": [
+        "amlodipine",
+        "ibuprofen"
+      ],
+      "level": "ask",
+      "why": "Ibuprofen does not mix well with blood pressure medicines.",
+      "action": "Ask a pharmacist before you take ibuprofen.",
+      "source": "nhs_ibu_mix"
+    },
+    {
+      "medicines": [
+        "ibuprofen",
+        "telmisartan"
+      ],
+      "level": "ask",
+      "why": "Ibuprofen does not mix well with blood pressure medicines.",
+      "action": "Ask a pharmacist before you take ibuprofen.",
+      "source": "nhs_ibu_mix"
+    },
+    {
+      "medicines": [
+        "ferrous_sulfate",
+        "levothyroxine"
+      ],
+      "level": "gap",
+      "why": "Iron stops levothyroxine being absorbed.",
+      "action": "Take them at least 4 hours apart.",
+      "source": "pi_iron_levo"
+    },
+    {
+      "medicines": [
+        "ciprofloxacin",
+        "ferrous_sulfate"
+      ],
+      "level": "gap",
+      "why": "Iron may reduce how well ciprofloxacin is absorbed.",
+      "action": "Ask your pharmacist how far apart to take them.",
+      "source": "rbh_cipro"
+    },
+    {
+      "medicines": [
+        "amlodipine",
+        "metformin"
+      ],
+      "level": "mild",
+      "why": "Usually fine together. Amlodipine may push blood sugar up a little.",
+      "action": "Keep checking your sugar as your doctor told you.",
+      "source": "pi_amlo_met"
+    },
+    {
+      "medicines": [
+        "clopidogrel",
+        "ibuprofen"
+      ],
+      "level": "serious",
+      "why": "Together they increase the risk of bleeding.",
+      "action": "Do not combine them unless your doctor has said it is OK. Paracetamol can be taken with clopidogrel.",
+      "source": "nhs_clopidogrel_mix"
+    },
+    {
+      "medicines": [
+        "clopidogrel",
+        "diclofenac"
+      ],
+      "level": "serious",
+      "why": "Together they increase the risk of bleeding.",
+      "action": "Do not combine them unless your doctor has said it is OK. Paracetamol can be taken with clopidogrel.",
+      "source": "nhs_clopidogrel_mix"
+    },
+    {
+      "medicines": [
+        "clopidogrel",
+        "warfarin"
+      ],
+      "level": "serious",
+      "why": "Together they increase the risk of bleeding.",
+      "action": "Do not combine them unless your doctor has said it is OK.",
+      "source": "nhs_clopidogrel_mix"
+    },
+    {
+      "medicines": [
+        "aspirin",
+        "clopidogrel"
+      ],
+      "level": "ask",
+      "why": "They are often prescribed together on purpose, but bleeding becomes more likely.",
+      "action": "Take both only if your doctor planned it. Watch for bleeding.",
+      "source": "nhs_clopidogrel_mix"
+    },
+    {
+      "medicines": [
+        "clopidogrel",
+        "omeprazole"
+      ],
+      "level": "serious",
+      "why": "They interact, and pharmacists advise against using them together.",
+      "action": "Ask the doctor about a different stomach medicine, such as pantoprazole.",
+      "source": "sps_clopidogrel_ppi"
+    },
+    {
+      "medicines": [
+        "omeprazole",
+        "warfarin"
+      ],
+      "level": "ask",
+      "why": "Omeprazole and warfarin can affect each other.",
+      "action": "Check with your doctor or pharmacist that this is planned.",
+      "source": "nhs_omeprazole_mix"
+    },
+    {
+      "medicines": [
+        "ramipril",
+        "spironolactone"
+      ],
+      "level": "ask",
+      "why": "Both can raise potassium in the blood.",
+      "action": "Check with your doctor or pharmacist that this is planned. Blood tests may be needed.",
+      "source": "nhs_ramipril_mix"
+    },
+    {
+      "medicines": [
+        "losartan",
+        "spironolactone"
+      ],
+      "level": "ask",
+      "why": "These may not mix well.",
+      "action": "Check with your doctor or pharmacist that this is planned.",
+      "source": "nhs_losartan"
+    },
+    {
+      "medicines": [
+        "losartan",
+        "ramipril"
+      ],
+      "level": "ask",
+      "why": "Both lower blood pressure in similar ways and may not mix well.",
+      "action": "Check with your doctor or pharmacist that this is planned.",
+      "source": "nhs_losartan"
+    },
+    {
+      "medicines": [
+        "ibuprofen",
+        "ramipril"
+      ],
+      "level": "ask",
+      "why": "This painkiller may affect how ramipril works.",
+      "action": "Check with your doctor or pharmacist that this is planned.",
+      "source": "nhs_ramipril_mix"
+    },
+    {
+      "medicines": [
+        "diclofenac",
+        "ramipril"
+      ],
+      "level": "ask",
+      "why": "This kind of painkiller may affect how ramipril works.",
+      "action": "Check with your doctor or pharmacist that this is planned.",
+      "source": "nhs_ramipril_mix"
+    },
+    {
+      "medicines": [
+        "ibuprofen",
+        "losartan"
+      ],
+      "level": "ask",
+      "why": "Ibuprofen may not mix well with losartan.",
+      "action": "Check with your doctor or pharmacist that this is planned.",
+      "source": "nhs_losartan"
+    },
+    {
+      "medicines": [
+        "ibuprofen",
+        "prednisolone"
+      ],
+      "level": "ask",
+      "why": "Prednisolone and ibuprofen may not mix well, and both can upset the stomach.",
+      "action": "Check with your doctor or pharmacist that this is planned.",
+      "source": "nhs_prednisolone"
+    },
+    {
+      "medicines": [
+        "aspirin",
+        "prednisolone"
+      ],
+      "level": "ask",
+      "why": "Prednisolone and aspirin may not mix well, and both can upset the stomach.",
+      "action": "Check with your doctor or pharmacist that this is planned.",
+      "source": "nhs_prednisolone"
+    },
+    {
+      "medicines": [
+        "diclofenac",
+        "prednisolone"
+      ],
+      "level": "ask",
+      "why": "Prednisolone and anti-inflammatory painkillers may not mix well, and both can upset the stomach.",
+      "action": "Check with your doctor or pharmacist that this is planned.",
+      "source": "nhs_prednisolone"
+    },
+    {
+      "medicines": [
+        "prednisolone",
+        "warfarin"
+      ],
+      "level": "ask",
+      "why": "Prednisolone may not mix well with blood thinners.",
+      "action": "Check with your doctor or pharmacist that this is planned.",
+      "source": "nhs_prednisolone"
+    },
+    {
+      "medicines": [
+        "metformin",
+        "prednisolone"
+      ],
+      "level": "ask",
+      "why": "Prednisolone may not mix well with diabetes medicines.",
+      "action": "Check with your doctor or pharmacist that this is planned. Sugar may need checking more often.",
+      "source": "nhs_prednisolone"
+    },
+    {
+      "medicines": [
+        "diclofenac",
+        "ibuprofen"
+      ],
+      "level": "ask",
+      "why": "They are the same kind of painkiller. Side effects like stomach ache become more likely.",
+      "action": "Do not take both without asking your doctor or pharmacist.",
+      "source": "nhs_ibuprofen_mix2"
+    }
+  ],
+  "allergy_groups": {
+    "penicillins": [
+      "penicillin",
+      "penicillins",
+      "amoxicillin",
+      "amoxycillin",
+      "ampicillin"
+    ],
+    "nsaids": [
+      "nsaid",
+      "nsaids",
+      "ibuprofen",
+      "aspirin",
+      "diclofenac",
+      "naproxen",
+      "brufen"
+    ]
+  }
+}

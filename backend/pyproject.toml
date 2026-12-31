@@ -1,0 +1,55 @@
+[project]
+name = "theekho-api"
+version = "1.0.0"
+description = "API for TheekHo, a care app for the weeks after a hospital stay"
+requires-python = ">=3.12"
+dependencies = [
+  "alembic>=1.20,<2",
+  "asyncpg>=0.32,<0.33",
+  "boto3>=1.45,<2",
+  "email-validator>=2.4,<3",
+  "fastapi>=0.170,<0.171",
+  "google-genai>=3.12,<4",
+  "httpx>=0.29,<0.30",
+  "pwdlib[argon2]>=0.4,<0.5",
+  "pydantic>=2.14,<3",
+  "pydantic-settings>=2.16,<3",
+  "pyjwt>=2.15,<3",
+  "pymongo>=4.20,<5",
+  "python-multipart>=0.0.37",
+  "pywebpush>=2.5,<3",
+  "requests>=2.32,<3",
+  "redis>=8.2,<9",
+  "sqlalchemy[asyncio]>=2.1,<2.2",
+  "uvicorn[standard]>=0.58,<0.59",
+]
+
+[project.optional-dependencies]
+dev = ["pytest>=9.2,<10", "pytest-asyncio>=1.5,<2", "ruff>=0.17,<0.18"]
+
+[build-system]
+requires = ["setuptools>=80"]
+build-backend = "setuptools.build_meta"
+
+[tool.setuptools.packages.find]
+include = ["app*"]
+
+[tool.setuptools.package-data]
+app = ["data/*.json"]
+
+[tool.pytest.ini_options]
+asyncio_mode = "auto"
+asyncio_default_fixture_loop_scope = "session"
+asyncio_default_test_loop_scope = "session"
+testpaths = ["tests"]
+
+[tool.ruff]
+line-length = 100
+target-version = "py312"
+
+[tool.ruff.lint]
+select = ["E", "F", "I", "B", "UP", "SIM", "ERA", "ASYNC", "S"]
+ignore = ["B008"]
+
+[tool.ruff.lint.per-file-ignores]
+"tests/*" = ["S"]

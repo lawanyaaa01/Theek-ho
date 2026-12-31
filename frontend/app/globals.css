@@ -1,0 +1,199 @@
+@import "tailwindcss";
+@import "@fontsource/baloo-2/600.css";
+@import "@fontsource/baloo-2/800.css";
+@import "@fontsource/mukta/400.css";
+@import "@fontsource/mukta/600.css";
+@import "@fontsource/mukta/700.css";
+
+@theme {
+  --font-display: "Baloo 2", system-ui, sans-serif;
+  --font-body: "Mukta", system-ui, sans-serif;
+
+  --color-ink: #2a1033;
+  --color-ink-soft: #5c4566;
+  --color-paper: #ffffff;
+  --color-marigold: #ffb91d;
+  --color-marigold-light: #ffe9ad;
+  --color-tangerine: #ff7a2f;
+  --color-hibiscus: #d61f5c;
+  --color-hibiscus-light: #ffd9e5;
+  --color-leaf: #0b6b3c;
+  --color-leaf-bright: #35b56a;
+  --color-leaf-light: #d3f3de;
+  --color-sky: #6fd0ff;
+  --color-sky-light: #d9f3ff;
+  --color-jamun: #5a2a9c;
+  --color-jamun-light: #e9ddfb;
+  --color-teal: #046a72;
+  --color-teal-light: #c9f0ef;
+}
+
+@layer base {
+  body {
+    background: var(--color-paper);
+    color: var(--color-ink);
+    font-family: var(--font-body);
+    font-size: 1.125rem;
+    line-height: 1.45;
+    -webkit-font-smoothing: antialiased;
+  }
+  h1,
+  h2,
+  h3 {
+    font-family: var(--font-display);
+    font-weight: 800;
+    line-height: 1.08;
+    text-wrap: balance;
+    overflow-wrap: break-word;
+  }
+  p {
+    text-wrap: pretty;
+  }
+  button:not(:disabled),
+  summary {
+    cursor: pointer;
+  }
+  :focus-visible {
+    outline: 3px solid var(--color-ink);
+    outline-offset: 3px;
+    box-shadow: 0 0 0 3px #fff;
+  }
+}
+
+@keyframes sway {
+  from {
+    transform: rotate(-5deg);
+  }
+  to {
+    transform: rotate(5deg);
+  }
+}
+@keyframes steam {
+  0% {
+    transform: translateY(6px) scaleX(1);
+    opacity: 0;
+  }
+  35% {
+    opacity: 0.85;
+  }
+  100% {
+    transform: translateY(-22px) scaleX(1.5);
+    opacity: 0;
+  }
+}
+@keyframes beat {
+  0%,
+  45%,
+  100% {
+    transform: scale(1);
+  }
+  15%,
+  32% {
+    transform: scale(1.18);
+  }
+}
+@keyframes ring {
+  0%,
+  60%,
+  100% {
+    transform: rotate(0deg);
+  }
+  68%,
+  84% {
+    transform: rotate(16deg);
+  }
+  76%,
+  92% {
+    transform: rotate(-16deg);
+  }
+}
+@keyframes ripple {
+  from {
+    transform: scale(0.7);
+    opacity: 0.9;
+  }
+  to {
+    transform: scale(var(--spread, 2.3));
+    opacity: 0;
+  }
+}
+@keyframes bob {
+  from {
+    transform: translateY(0) rotate(var(--tilt, 0deg));
+  }
+  to {
+    transform: translateY(-10px) rotate(calc(var(--tilt, 0deg) + 4deg));
+  }
+}
+@keyframes twinkle {
+  from {
+    opacity: 0.25;
+  }
+  to {
+    opacity: 1;
+  }
+}
+@keyframes spin-slow {
+  to {
+    transform: rotate(360deg);
+  }
+}
+@keyframes drift {
+  to {
+    transform: translateX(110vw);
+  }
+}
+
+@utility animate-sway {
+  animation: sway 2.6s ease-in-out infinite alternate;
+  transform-origin: top center;
+}
+@utility animate-steam {
+  animation: steam 2.8s ease-out infinite;
+}
+@utility animate-beat {
+  animation: beat 1.3s ease-in-out infinite;
+}
+@utility animate-bell {
+  animation: ring 2.6s ease-in-out infinite;
+  transform-origin: top center;
+}
+@utility animate-ripple {
+  animation: ripple 1.8s ease-out infinite;
+}
+@utility animate-bob {
+  animation: bob 2.4s ease-in-out infinite alternate;
+}
+@utility animate-twinkle {
+  animation: twinkle 1.6s ease-in-out infinite alternate;
+}
+@utility animate-spin-slow {
+  animation: spin-slow 26s linear infinite;
+}
+@utility animate-drift {
+  animation: drift 60s linear infinite;
+}
+
+/* Motion is decoration here. People who ask for less of it get a still, complete picture. */
+@media (prefers-reduced-motion: reduce) {
+  *,
+  *::before,
+  *::after {
+    animation: none !important;
+    transition-duration: 0.01ms !important;
+  }
+}
+
+@media print {
+  .no-print {
+    display: none !important;
+  }
+  body {
+    font-size: 11pt;
+  }
+}
+
+/* The top bar and tabs must always fit the screen, so they undo the bigger-letters choice. */
+.steady-size {
+  zoom: calc(1 / var(--text-scale, 1));
+}

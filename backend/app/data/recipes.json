@@ -1,0 +1,889 @@
+{
+  "note": "Everyday home recipes written for this app. They are ideas, not a medical diet.",
+  "words": {
+    "allergens": {
+      "milk": [
+        "milk",
+        "dahi",
+        "curd",
+        "yogurt",
+        "yoghurt",
+        "paneer",
+        "ghee",
+        "butter",
+        "buttermilk",
+        "cream",
+        "cheese",
+        "khoya",
+        "lassi",
+        "chaas",
+        "raita",
+        "whey",
+        "kheer"
+      ],
+      "nuts": [
+        "almond",
+        "badam",
+        "cashew",
+        "kaju",
+        "walnut",
+        "akhrot",
+        "pista",
+        "pistachio",
+        "hazelnut",
+        "nut"
+      ],
+      "peanut": [
+        "peanut",
+        "groundnut",
+        "moongphali",
+        "singdana"
+      ],
+      "gluten": [
+        "wheat",
+        "atta",
+        "roti",
+        "chapati",
+        "maida",
+        "suji",
+        "sooji",
+        "rava",
+        "semolina",
+        "dalia",
+        "bread",
+        "barley",
+        "jau",
+        "sevai",
+        "vermicelli",
+        "pasta",
+        "noodle",
+        "naan",
+        "paratha"
+      ],
+      "egg": [
+        "egg",
+        "anda",
+        "mayonnaise",
+        "omelette"
+      ],
+      "soy": [
+        "soy",
+        "soya",
+        "tofu"
+      ],
+      "fish": [
+        "fish",
+        "machli",
+        "surmai",
+        "pomfret",
+        "rohu",
+        "tuna",
+        "salmon"
+      ],
+      "shellfish": [
+        "prawn",
+        "shrimp",
+        "crab",
+        "lobster",
+        "jhinga"
+      ],
+      "sesame": [
+        "sesame",
+        "til",
+        "tahini"
+      ]
+    },
+    "allergen_names": {
+      "milk": [
+        "milk",
+        "dairy",
+        "lactose"
+      ],
+      "nuts": [
+        "nut",
+        "nuts",
+        "tree nuts"
+      ],
+      "peanut": [
+        "peanut",
+        "peanuts",
+        "groundnut",
+        "groundnuts"
+      ],
+      "gluten": [
+        "gluten",
+        "wheat",
+        "coeliac",
+        "celiac"
+      ],
+      "egg": [
+        "egg",
+        "eggs"
+      ],
+      "soy": [
+        "soy",
+        "soya"
+      ],
+      "fish": [
+        "fish"
+      ],
+      "shellfish": [
+        "shellfish",
+        "prawn",
+        "prawns",
+        "shrimp"
+      ],
+      "sesame": [
+        "sesame",
+        "til"
+      ]
+    },
+    "meat": [
+      "chicken",
+      "mutton",
+      "meat",
+      "lamb",
+      "goat",
+      "beef",
+      "pork",
+      "keema",
+      "bacon",
+      "ham",
+      "gelatin",
+      "bone"
+    ],
+    "root_vegetables": [
+      "onion",
+      "pyaz",
+      "garlic",
+      "lehsun",
+      "potato",
+      "aloo",
+      "carrot",
+      "gajar",
+      "beetroot",
+      "radish",
+      "mooli",
+      "ginger",
+      "adrak",
+      "turnip",
+      "yam",
+      "suran"
+    ],
+    "honey": [
+      "honey",
+      "shahad"
+    ]
+  },
+  "recipes": [
+    {
+      "key": "moong_khichdi",
+      "name": "Soft moong dal khichdi",
+      "name_hi": "मूंग दाल खिचड़ी",
+      "meals": [
+        "lunch",
+        "dinner"
+      ],
+      "minutes": 30,
+      "ingredients": [
+        {
+          "name": "Rice",
+          "amount": "1/2 cup"
+        },
+        {
+          "name": "Yellow moong dal",
+          "amount": "1/2 cup"
+        },
+        {
+          "name": "Turmeric",
+          "amount": "1/4 teaspoon"
+        },
+        {
+          "name": "Cumin seeds",
+          "amount": "1/2 teaspoon"
+        },
+        {
+          "name": "Oil",
+          "amount": "2 teaspoons"
+        },
+        {
+          "name": "Salt",
+          "amount": "as your doctor allows"
+        },
+        {
+          "name": "Water",
+          "amount": "4 cups"
+        }
+      ],
+      "steps": [
+        "Wash the rice and dal together.",
+        "Warm the oil and let the cumin crackle.",
+        "Add everything and pressure cook for 4 whistles.",
+        "Stir until soft. Add warm water if it is thick."
+      ]
+    },
+    {
+      "key": "dal_roti",
+      "name": "Dal and roti",
+      "name_hi": "दाल रोटी",
+      "meals": [
+        "lunch",
+        "dinner"
+      ],
+      "minutes": 35,
+      "ingredients": [
+        {
+          "name": "Toor dal",
+          "amount": "1/2 cup"
+        },
+        {
+          "name": "Wheat atta",
+          "amount": "1 cup"
+        },
+        {
+          "name": "Tomato",
+          "amount": "1"
+        },
+        {
+          "name": "Garlic",
+          "amount": "2 cloves"
+        },
+        {
+          "name": "Turmeric",
+          "amount": "1/4 teaspoon"
+        },
+        {
+          "name": "Cumin seeds",
+          "amount": "1/2 teaspoon"
+        },
+        {
+          "name": "Oil",
+          "amount": "2 teaspoons"
+        },
+        {
+          "name": "Salt",
+          "amount": "as your doctor allows"
+        }
+      ],
+      "steps": [
+        "Pressure cook the dal with turmeric.",
+        "Fry cumin, garlic and tomato, then mix with the dal.",
+        "Knead the atta with water and rest it for 10 minutes.",
+        "Roll thin rotis and cook them on a hot tawa."
+      ]
+    },
+    {
+      "key": "curd_rice",
+      "name": "Curd rice",
+      "name_hi": "दही चावल",
+      "meals": [
+        "lunch"
+      ],
+      "minutes": 15,
+      "ingredients": [
+        {
+          "name": "Cooked rice",
+          "amount": "1 cup"
+        },
+        {
+          "name": "Dahi",
+          "amount": "3/4 cup"
+        },
+        {
+          "name": "Grated cucumber",
+          "amount": "1/4 cup"
+        },
+        {
+          "name": "Mustard seeds",
+          "amount": "1/2 teaspoon"
+        },
+        {
+          "name": "Curry leaves",
+          "amount": "5"
+        },
+        {
+          "name": "Oil",
+          "amount": "1 teaspoon"
+        },
+        {
+          "name": "Salt",
+          "amount": "as your doctor allows"
+        }
+      ],
+      "steps": [
+        "Mash the rice while it is warm.",
+        "Mix in the dahi and cucumber.",
+        "Heat the oil, crackle the mustard seeds and curry leaves, and pour over."
+      ]
+    },
+    {
+      "key": "vegetable_poha",
+      "name": "Vegetable poha",
+      "name_hi": "पोहा",
+      "meals": [
+        "breakfast",
+        "snack"
+      ],
+      "minutes": 20,
+      "ingredients": [
+        {
+          "name": "Thick poha",
+          "amount": "1 1/2 cups"
+        },
+        {
+          "name": "Onion",
+          "amount": "1 small"
+        },
+        {
+          "name": "Carrot",
+          "amount": "1/2, chopped small"
+        },
+        {
+          "name": "Peas",
+          "amount": "1/4 cup"
+        },
+        {
+          "name": "Turmeric",
+          "amount": "1/4 teaspoon"
+        },
+        {
+          "name": "Mustard seeds",
+          "amount": "1/2 teaspoon"
+        },
+        {
+          "name": "Oil",
+          "amount": "2 teaspoons"
+        },
+        {
+          "name": "Lemon",
+          "amount": "1/2"
+        },
+        {
+          "name": "Salt",
+          "amount": "as your doctor allows"
+        }
+      ],
+      "steps": [
+        "Rinse the poha and drain it well.",
+        "Crackle the mustard seeds and soften the onion.",
+        "Add carrot, peas and turmeric. Cover until soft.",
+        "Fold in the poha, warm it, and finish with lemon."
+      ]
+    },
+    {
+      "key": "idli_sambar",
+      "name": "Idli and sambar",
+      "name_hi": "इडली सांबर",
+      "meals": [
+        "breakfast"
+      ],
+      "minutes": 35,
+      "ingredients": [
+        {
+          "name": "Idli batter of rice and urad dal",
+          "amount": "2 cups"
+        },
+        {
+          "name": "Toor dal",
+          "amount": "1/3 cup"
+        },
+        {
+          "name": "Mixed vegetables such as pumpkin and drumstick",
+          "amount": "1 cup"
+        },
+        {
+          "name": "Tamarind",
+          "amount": "1 small piece"
+        },
+        {
+          "name": "Sambar powder",
+          "amount": "1 teaspoon"
+        },
+        {
+          "name": "Mustard seeds",
+          "amount": "1/2 teaspoon"
+        },
+        {
+          "name": "Oil",
+          "amount": "1 teaspoon"
+        },
+        {
+          "name": "Salt",
+          "amount": "as your doctor allows"
+        }
+      ],
+      "steps": [
+        "Steam the batter in greased moulds for 10 to 12 minutes.",
+        "Cook the dal and vegetables until soft.",
+        "Add tamarind water and sambar powder and boil for 5 minutes.",
+        "Crackle the mustard seeds in oil and pour over the sambar."
+      ]
+    },
+    {
+      "key": "ragi_porridge",
+      "name": "Ragi porridge",
+      "name_hi": "रागी का दलिया",
+      "meals": [
+        "breakfast",
+        "snack"
+      ],
+      "minutes": 12,
+      "ingredients": [
+        {
+          "name": "Ragi flour",
+          "amount": "3 tablespoons"
+        },
+        {
+          "name": "Milk",
+          "amount": "1 cup"
+        },
+        {
+          "name": "Water",
+          "amount": "1 cup"
+        },
+        {
+          "name": "Cardamom",
+          "amount": "1 pinch"
+        },
+        {
+          "name": "Banana",
+          "amount": "1/2, sliced"
+        }
+      ],
+      "steps": [
+        "Mix the ragi with a little cold water so there are no lumps.",
+        "Boil the rest of the water, pour in the ragi and stir for 5 minutes.",
+        "Add the milk and cardamom and warm through.",
+        "Top with banana."
+      ]
+    },
+    {
+      "key": "ragi_water",
+      "name": "Savoury ragi kanji",
+      "name_hi": "रागी कांजी",
+      "meals": [
+        "breakfast",
+        "snack"
+      ],
+      "minutes": 12,
+      "ingredients": [
+        {
+          "name": "Ragi flour",
+          "amount": "3 tablespoons"
+        },
+        {
+          "name": "Water",
+          "amount": "2 cups"
+        },
+        {
+          "name": "Cumin powder",
+          "amount": "1/4 teaspoon"
+        },
+        {
+          "name": "Coriander leaves",
+          "amount": "1 tablespoon"
+        },
+        {
+          "name": "Salt",
+          "amount": "as your doctor allows"
+        }
+      ],
+      "steps": [
+        "Mix the ragi with a little cold water.",
+        "Boil the rest of the water, pour in the ragi and stir for 6 minutes.",
+        "Let it cool until warm, then add cumin and coriander."
+      ]
+    },
+    {
+      "key": "lauki_sabzi",
+      "name": "Lauki sabzi and roti",
+      "name_hi": "लौकी की सब्ज़ी",
+      "meals": [
+        "lunch",
+        "dinner"
+      ],
+      "minutes": 30,
+      "ingredients": [
+        {
+          "name": "Lauki (bottle gourd)",
+          "amount": "2 cups, cubed"
+        },
+        {
+          "name": "Tomato",
+          "amount": "1"
+        },
+        {
+          "name": "Cumin seeds",
+          "amount": "1/2 teaspoon"
+        },
+        {
+          "name": "Turmeric",
+          "amount": "1/4 teaspoon"
+        },
+        {
+          "name": "Coriander powder",
+          "amount": "1 teaspoon"
+        },
+        {
+          "name": "Wheat atta",
+          "amount": "1 cup"
+        },
+        {
+          "name": "Oil",
+          "amount": "2 teaspoons"
+        },
+        {
+          "name": "Salt",
+          "amount": "as your doctor allows"
+        }
+      ],
+      "steps": [
+        "Crackle the cumin and cook the tomato until soft.",
+        "Add the lauki and spices, cover, and cook until tender.",
+        "Make thin rotis from the atta."
+      ]
+    },
+    {
+      "key": "paneer_bhurji",
+      "name": "Paneer bhurji",
+      "name_hi": "पनीर भुर्जी",
+      "meals": [
+        "breakfast",
+        "dinner"
+      ],
+      "minutes": 15,
+      "ingredients": [
+        {
+          "name": "Paneer",
+          "amount": "150 g, crumbled"
+        },
+        {
+          "name": "Onion",
+          "amount": "1 small"
+        },
+        {
+          "name": "Tomato",
+          "amount": "1"
+        },
+        {
+          "name": "Capsicum",
+          "amount": "1/4 cup"
+        },
+        {
+          "name": "Turmeric",
+          "amount": "1/4 teaspoon"
+        },
+        {
+          "name": "Oil",
+          "amount": "2 teaspoons"
+        },
+        {
+          "name": "Salt",
+          "amount": "as your doctor allows"
+        }
+      ],
+      "steps": [
+        "Soften the onion, then the tomato and capsicum.",
+        "Add turmeric and paneer and cook for 3 minutes.",
+        "Eat with roti or soft rice."
+      ]
+    },
+    {
+      "key": "egg_bhurji",
+      "name": "Egg bhurji",
+      "name_hi": "अंडा भुर्जी",
+      "meals": [
+        "breakfast",
+        "dinner"
+      ],
+      "minutes": 12,
+      "ingredients": [
+        {
+          "name": "Eggs",
+          "amount": "2"
+        },
+        {
+          "name": "Onion",
+          "amount": "1 small"
+        },
+        {
+          "name": "Tomato",
+          "amount": "1"
+        },
+        {
+          "name": "Turmeric",
+          "amount": "1 pinch"
+        },
+        {
+          "name": "Oil",
+          "amount": "2 teaspoons"
+        },
+        {
+          "name": "Salt",
+          "amount": "as your doctor allows"
+        }
+      ],
+      "steps": [
+        "Soften the onion and tomato.",
+        "Pour in the beaten eggs with turmeric.",
+        "Stir until the egg is cooked right through."
+      ]
+    },
+    {
+      "key": "vegetable_soup",
+      "name": "Clear vegetable soup",
+      "name_hi": "सब्ज़ियों का सूप",
+      "meals": [
+        "dinner",
+        "snack"
+      ],
+      "minutes": 25,
+      "ingredients": [
+        {
+          "name": "Carrot",
+          "amount": "1"
+        },
+        {
+          "name": "Beans",
+          "amount": "1/2 cup"
+        },
+        {
+          "name": "Lauki (bottle gourd)",
+          "amount": "1 cup"
+        },
+        {
+          "name": "Tomato",
+          "amount": "2"
+        },
+        {
+          "name": "Black pepper",
+          "amount": "1 pinch"
+        },
+        {
+          "name": "Water",
+          "amount": "4 cups"
+        },
+        {
+          "name": "Salt",
+          "amount": "as your doctor allows"
+        }
+      ],
+      "steps": [
+        "Chop everything small.",
+        "Boil for 20 minutes until very soft.",
+        "Blend it smooth if chewing is hard. Finish with pepper."
+      ]
+    },
+    {
+      "key": "chana_salad",
+      "name": "Warm chana salad",
+      "name_hi": "चना सलाद",
+      "meals": [
+        "snack",
+        "lunch"
+      ],
+      "minutes": 10,
+      "ingredients": [
+        {
+          "name": "Boiled chole (chickpeas)",
+          "amount": "1 cup"
+        },
+        {
+          "name": "Cucumber",
+          "amount": "1/2"
+        },
+        {
+          "name": "Tomato",
+          "amount": "1"
+        },
+        {
+          "name": "Lemon",
+          "amount": "1/2"
+        },
+        {
+          "name": "Coriander leaves",
+          "amount": "2 tablespoons"
+        },
+        {
+          "name": "Cumin powder",
+          "amount": "1/4 teaspoon"
+        },
+        {
+          "name": "Salt",
+          "amount": "as your doctor allows"
+        }
+      ],
+      "steps": [
+        "Warm the boiled chole.",
+        "Mix with the chopped vegetables, lemon and cumin."
+      ]
+    },
+    {
+      "key": "dal_palak",
+      "name": "Dal palak and rice",
+      "name_hi": "दाल पालक",
+      "meals": [
+        "lunch",
+        "dinner"
+      ],
+      "minutes": 30,
+      "ingredients": [
+        {
+          "name": "Moong dal",
+          "amount": "1/2 cup"
+        },
+        {
+          "name": "Palak (spinach)",
+          "amount": "2 cups, chopped"
+        },
+        {
+          "name": "Garlic",
+          "amount": "2 cloves"
+        },
+        {
+          "name": "Cumin seeds",
+          "amount": "1/2 teaspoon"
+        },
+        {
+          "name": "Turmeric",
+          "amount": "1/4 teaspoon"
+        },
+        {
+          "name": "Rice",
+          "amount": "1/2 cup"
+        },
+        {
+          "name": "Oil",
+          "amount": "2 teaspoons"
+        },
+        {
+          "name": "Salt",
+          "amount": "as your doctor allows"
+        }
+      ],
+      "steps": [
+        "Cook the dal with turmeric until soft.",
+        "Add the washed palak and boil for 4 minutes.",
+        "Fry cumin and garlic in oil and pour over.",
+        "Serve with soft rice."
+      ]
+    },
+    {
+      "key": "besan_chilla",
+      "name": "Besan chilla",
+      "name_hi": "बेसन चीला",
+      "meals": [
+        "breakfast",
+        "snack"
+      ],
+      "minutes": 15,
+      "ingredients": [
+        {
+          "name": "Besan (gram flour)",
+          "amount": "1 cup"
+        },
+        {
+          "name": "Onion",
+          "amount": "1 small"
+        },
+        {
+          "name": "Tomato",
+          "amount": "1 small"
+        },
+        {
+          "name": "Coriander leaves",
+          "amount": "2 tablespoons"
+        },
+        {
+          "name": "Turmeric",
+          "amount": "1/4 teaspoon"
+        },
+        {
+          "name": "Oil",
+          "amount": "2 teaspoons"
+        },
+        {
+          "name": "Salt",
+          "amount": "as your doctor allows"
+        }
+      ],
+      "steps": [
+        "Whisk the besan with water into a thin batter.",
+        "Stir in the chopped vegetables and turmeric.",
+        "Spread on a warm pan and cook both sides."
+      ]
+    },
+    {
+      "key": "jain_moong",
+      "name": "Plain moong dal and rice",
+      "name_hi": "सादी मूंग दाल",
+      "meals": [
+        "lunch",
+        "dinner"
+      ],
+      "minutes": 25,
+      "ingredients": [
+        {
+          "name": "Moong dal",
+          "amount": "1/2 cup"
+        },
+        {
+          "name": "Rice",
+          "amount": "1/2 cup"
+        },
+        {
+          "name": "Tomato",
+          "amount": "1"
+        },
+        {
+          "name": "Cumin seeds",
+          "amount": "1/2 teaspoon"
+        },
+        {
+          "name": "Turmeric",
+          "amount": "1/4 teaspoon"
+        },
+        {
+          "name": "Oil",
+          "amount": "2 teaspoons"
+        },
+        {
+          "name": "Salt",
+          "amount": "as your doctor allows"
+        }
+      ],
+      "steps": [
+        "Cook the dal with turmeric until soft.",
+        "Crackle the cumin in oil and add the tomato.",
+        "Mix with the dal and serve with soft rice."
+      ]
+    },
+    {
+      "key": "fruit_bowl",
+      "name": "Fruit bowl",
+      "name_hi": "फलों की कटोरी",
+      "meals": [
+        "snack"
+      ],
+      "minutes": 5,
+      "ingredients": [
+        {
+          "name": "Papaya",
+          "amount": "1/2 cup"
+        },
+        {
+          "name": "Apple",
+          "amount": "1/2"
+        },
+        {
+          "name": "Pomegranate",
+          "amount": "1/4 cup"
+        }
+      ],
+      "steps": [
+        "Wash and cut the fruit just before eating.",
+        "Eat it plain, without added sugar."
+      ]
+    }
+  ]
+}
