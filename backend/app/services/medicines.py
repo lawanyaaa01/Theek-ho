@@ -12,6 +12,7 @@ from app.errors import Conflict, NotFound
 from app.models import DoseLog, DoseStatus, Medicine, PatientProfile, Slot, utc_now
 from app.schemas import DayOut, DoseOut, GridDay, MedicineIn, MedicineOut
 from app.services import catalog, schedule
+from app.services.drug_facts import look_up
 
 LogKey = tuple[UUID, date, Slot]
 LOW_STOCK_DAYS = 3
@@ -45,11 +46,14 @@ async def get_medicine(db: AsyncSession, patient_id: UUID, medicine_id: UUID) ->
     return medicine
 
 
-def build_medicine(patient_id: UUID, request: MedicineIn, paper_id: UUID | None = None) -> Medicine:
+async def build_medicine(
+    db: AsyncSession, patient_id: UUID, request: MedicineIn, paper_id: UUID | None = None
+) -> Medicine:
+    facts = await look_up(db, [request.name])
     return Medicine(
         patient_id=patient_id,
         paper_id=paper_id,
-        catalog_key=catalog.find_medicine_key(request.name),
+        catalog_key=facts.find(request.name).catalog_key,
         **request.model_dump(exclude={"starts_on"}),
         starts_on=request.starts_on or schedule.local_now().date(),
     )

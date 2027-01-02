@@ -68,7 +68,7 @@ def make_user(name: str, role: Role, workplace: str = "") -> User:
 async def add_medicine(
     db: AsyncSession, patient: User, request: MedicineIn, paper: Paper | None = None
 ) -> Medicine:
-    medicine = medicines.build_medicine(patient.id, request, paper.id if paper else None)
+    medicine = await medicines.build_medicine(db, patient.id, request, paper.id if paper else None)
     medicine.id = uuid4()
     db.add(medicine)
     await db.flush()

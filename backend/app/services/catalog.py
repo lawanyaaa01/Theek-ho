@@ -81,20 +81,6 @@ def find_food_key(name: str) -> str | None:
     return food_names().get(simplify(name))
 
 
-def belongs_to_allergy(medicine_name: str, allergy: str) -> bool:
-    """True for the medicine itself, or one from a group such as penicillins."""
-    medicine_key, allergy_key = find_medicine_key(medicine_name), find_medicine_key(allergy)
-    if medicine_key is None:
-        return simplify(medicine_name) == simplify(allergy)
-    if medicine_key == allergy_key:
-        return True
-    allergy_words = set(simplify(allergy).split())
-    return any(
-        allergy_words & set(load_catalog()["allergy_groups"][group])
-        for group in medicines_by_key()[medicine_key].get("allergy_groups", [])
-    )
-
-
 def source(key: str) -> SourceOut:
     return SourceOut(**load_catalog()["sources"][key])
 
@@ -144,46 +130,20 @@ def get_effects(medicine_key: str) -> MedicineEffects:
     )
 
 
-def check_pair(first_name: str, second_name: str) -> PairOut:
-    first_key, second_key = find_medicine_key(first_name), find_medicine_key(second_name)
-    if first_key is None or second_key is None:
-        return PairOut(
-            first=first_name,
-            second=second_name,
-            level="unknown",
-            why="At least one of these is not in our list.",
-            action="Ask your pharmacist before taking them together.",
-        )
-
-    names = medicines_by_key()
-    first, second = names[first_key]["name"], names[second_key]["name"]
-    if first_key == second_key:
-        return PairOut(
-            first=first_name,
-            second=second_name,
-            level="serious",
-            why=f"Both contain {first}. Taking both could mean a double dose.",
-            action="Ask your doctor which one to take. Do not take both.",
-        )
-
+def find_pair(first_key: str, second_key: str) -> PairOut | None:
     wanted = sorted([first_key, second_key])
+    names = medicines_by_key()
     for pair in load_catalog()["pairs"]:
         if pair["medicines"] == wanted:
             return PairOut(
-                first=first,
-                second=second,
+                first=names[first_key]["name"],
+                second=names[second_key]["name"],
                 level=pair["level"],
                 why=pair["why"],
                 action=pair["action"],
                 source=source(pair["source"]),
             )
-    return PairOut(
-        first=first,
-        second=second,
-        level="none_listed",
-        why="Our list has no caution for this pair.",
-        action="Our list is short. Ask your pharmacist if you are not sure.",
-    )
+    return None
 
 
 def meaningful_words(text: str) -> set[str]:

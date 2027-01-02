@@ -2,6 +2,7 @@
 
 import Link from "next/link";
 import { Button, PageTitle, Room, Wide } from "@/components/ui/basics";
+import { MedicineListCredits } from "@/components/medicine-list-credits";
 import { Icon, type IconName } from "@/components/ui/icons";
 import { useSession } from "@/lib/session";
 
@@ -101,6 +102,9 @@ export default function MorePage() {
             {user?.is_demo && ", a made-up demo patient"}
           </p>
           <Button onClick={signOut}>Sign out</Button>
+        </div>
+        <div className="mt-8">
+          <MedicineListCredits />
         </div>
       </Wide>
     </Room>

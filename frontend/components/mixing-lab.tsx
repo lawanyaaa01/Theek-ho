@@ -8,7 +8,7 @@ import { api, messageOf } from "@/lib/api";
 import type { Pair, PairLevel } from "@/lib/types";
 import { pairLooks } from "@/lib/verdicts";
 import { Capsule } from "./art/capsule";
-import { Button, ErrorNote, SourceLink } from "./ui/basics";
+import { Button, ErrorNote, Field, SourceLink } from "./ui/basics";
 
 const FIRST_COLOR = "#ffb91d";
 const SECOND_COLOR = "#6fd0ff";
@@ -78,30 +78,34 @@ function Middle({ level }: { level: PairLevel }) {
   );
 }
 
-function MedicinePicker({
-  label,
-  value,
-  names,
-  onChange,
-}: {
+interface MedicinePickerProps {
+  id: string;
   label: string;
   value: string;
   names: string[];
   onChange: (name: string) => void;
-}) {
+}
+
+/** Any medicine can be typed. Our own list only gives suggestions. */
+function MedicinePicker({ id, label, value, names, onChange }: MedicinePickerProps) {
   return (
-    <label className="block min-w-0 flex-1 font-bold">
-      {label}
-      <select
+    <div className="min-w-0 flex-1">
+      <Field
+        id={id}
+        label={label}
         value={value}
+        maxLength={80}
+        autoComplete="off"
+        list={`${id}-names`}
+        onFocus={(event) => event.target.select()}
         onChange={(event) => onChange(event.target.value)}
-        className="mt-1 min-h-13 w-full rounded-2xl border-2 border-ink bg-white px-3 font-normal text-ink"
-      >
+      />
+      <datalist id={`${id}-names`}>
         {names.map((name) => (
-          <option key={name}>{name}</option>
+          <option key={name} value={name} />
         ))}
-      </select>
-    </label>
+      </datalist>
+    </div>
   );
 }
 
@@ -209,12 +213,14 @@ export function MixingLab({ names, myPairs }: { names: string[]; myPairs: Pair[]
 
       <div className="mt-4 flex gap-3">
         <MedicinePicker
+          id="first-medicine"
           label="This one"
           value={first}
           names={names}
           onChange={(name) => choose(setFirst, name)}
         />
         <MedicinePicker
+          id="second-medicine"
           label="and this one"
           value={second}
           names={names}
@@ -224,7 +230,7 @@ export function MixingLab({ names, myPairs }: { names: string[]; myPairs: Pair[]
       <Button
         color="marigold"
         className="mt-4 min-h-14 w-full text-xl"
-        disabled={isMixing || !first || !second}
+        disabled={isMixing || !first.trim() || !second.trim()}
         onClick={() => mix(first, second)}
       >
         {isMixing ? "Mixing…" : "Can I take them together?"}

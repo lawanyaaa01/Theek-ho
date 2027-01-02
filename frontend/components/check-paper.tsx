@@ -8,6 +8,7 @@ import { api, messageOf } from "@/lib/api";
 import { indianDay, timingNames, toIndianTime } from "@/lib/format";
 import type { FoodTiming, Paper, PaperSaved, SafetyFlag } from "@/lib/types";
 import { usePrivateFile } from "./private-image";
+import { MedicineListCredits } from "./medicine-list-credits";
 import { SafetyFlags } from "./safety-flags";
 import { type SlotCounts, SlotStepper } from "./slot-stepper";
 import { Button, ErrorNote, Field } from "./ui/basics";
@@ -357,9 +358,10 @@ export function CheckPaper({ patientId, paper, canDecide, onSaved }: CheckPaperP
           </h2>
           <SafetyFlags flags={flags} onReplace={(id) => setReplaces([...replaces, id])} />
           <p className="mt-3 text-base">
-            Our list is short. No caution here does not mean it is safe. A pharmacist can check
-            more.
+            Our list does not cover everything. No caution here does not mean it is safe. A
+            pharmacist can check more.
           </p>
+          <MedicineListCredits />
         </section>
         {paper.has_file && (
           <section className="rounded-3xl bg-white p-5">

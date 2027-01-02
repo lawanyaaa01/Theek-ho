@@ -14,6 +14,7 @@ from app.schemas import (
     SymptomSavedOut,
 )
 from app.services import catalog, medicines, schedule, summary
+from app.services.drug_facts import look_up
 
 router = APIRouter(prefix="/safety", tags=["safety"])
 
@@ -33,12 +34,15 @@ async def list_medicine_names(_: CurrentUser) -> Envelope[list[str]]:
 @router.get("/pairs")
 async def list_my_pairs(user: PatientUser, db: DbSession) -> Envelope[list[PairOut]]:
     current = await medicines.current_medicines(db, user.id)
-    return Envelope(data=summary.cautions_between([medicine.name for medicine in current]))
+    return Envelope(
+        data=await summary.cautions_between(db, [medicine.name for medicine in current])
+    )
 
 
 @router.post("/pairs/check")
-async def check_pair(request: PairRequest, _: CurrentUser) -> Envelope[PairOut]:
-    return Envelope(data=catalog.check_pair(request.first, request.second))
+async def check_pair(request: PairRequest, _: CurrentUser, db: DbSession) -> Envelope[PairOut]:
+    facts = await look_up(db, [request.first, request.second])
+    return Envelope(data=facts.check_pair(request.first, request.second))
 
 
 @router.get("/symptoms")

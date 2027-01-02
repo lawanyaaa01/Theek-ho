@@ -20,6 +20,7 @@ from sqlalchemy import (
     UniqueConstraint,
     func,
 )
+from sqlalchemy.dialects.postgresql import ARRAY
 from sqlalchemy.orm import Mapped, mapped_column
 
 from app.db import Base
@@ -411,6 +412,33 @@ Index(
     func.ll_to_earth(Pharmacy.latitude, Pharmacy.longitude),
     postgresql_using="gist",
 )
+
+
+class Severity(StrEnum):
+    MAJOR = "major"
+    MODERATE = "moderate"
+    MINOR = "minor"
+    UNKNOWN = "unknown"
+
+
+class DrugName(Base):
+    """A brand or ingredient from the downloaded lists, and what is inside it."""
+
+    __tablename__ = "drug_names"
+
+    name: Mapped[str] = mapped_column(String(120), primary_key=True)
+    ingredients: Mapped[list[str]] = mapped_column(ARRAY(String(120)))
+    has_clash_list: Mapped[bool] = mapped_column()
+
+
+class DrugPair(Base):
+    """Two ingredients that affect each other. `first` comes before `second` in the alphabet."""
+
+    __tablename__ = "drug_pairs"
+
+    first: Mapped[str] = mapped_column(String(120), primary_key=True)
+    second: Mapped[str] = mapped_column(String(120), primary_key=True)
+    severity: Mapped[Severity] = mapped_column(text_enum(Severity))
 
 
 class Product(Base):

@@ -3,6 +3,7 @@ import json
 import pytest
 
 from app.services import catalog
+from app.services.drug_facts import DrugFacts
 
 PNG = b"\x89PNG\r\n\x1a\n" + b"0" * 64
 
@@ -78,7 +79,7 @@ async def test_photo_without_gemini_gives_a_helpful_error(sign_up):
     ],
 )
 def test_pairs(first, second, level):
-    assert catalog.check_pair(first, second).level == level
+    assert DrugFacts().check_pair(first, second).level == level
 
 
 async def test_symptom_is_saved_and_matched_without_blame(sign_up):

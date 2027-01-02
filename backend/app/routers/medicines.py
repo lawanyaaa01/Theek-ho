@@ -24,7 +24,7 @@ async def list_medicines(user: PatientUser, db: DbSession) -> Envelope[list[Medi
 async def add_medicine(
     request: MedicineIn, user: PatientUser, db: DbSession
 ) -> Envelope[MedicineOut]:
-    medicine = medicines.build_medicine(user.id, request)
+    medicine = await medicines.build_medicine(db, user.id, request)
     db.add(medicine)
     await db.commit()
     meals = await medicines.get_meal_times(db, user.id)

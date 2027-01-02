@@ -261,7 +261,7 @@ async def start_medicines(
         old = await medicines.get_medicine(db, patient_id, medicine_id)
         old.stopped_at = schedule.local_now()
     for medicine in request.medicines:
-        db.add(medicines.build_medicine(patient_id, medicine, paper.id))
+        db.add(await medicines.build_medicine(db, patient_id, medicine, paper.id))
     for visit in request.visits:
         db.add(Visit(patient_id=patient_id, **visit.model_dump()))
 

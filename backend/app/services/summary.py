@@ -27,7 +27,8 @@ from app.schemas import (
     SummaryOut,
     SymptomOut,
 )
-from app.services import catalog, medicines, schedule
+from app.services import medicines, schedule
+from app.services.drug_facts import look_up
 from app.services.home_checks import find_attention
 from app.services.papers import latest_confirmed
 from app.services.visits import list_visits
@@ -60,8 +61,9 @@ def number_of_doses(count: int) -> str:
     return "1 dose" if count == 1 else f"{count} doses"
 
 
-def cautions_between(names: list[str]) -> list[PairOut]:
-    pairs = [catalog.check_pair(first, second) for first, second in combinations(names, 2)]
+async def cautions_between(db: AsyncSession, names: list[str]) -> list[PairOut]:
+    facts = await look_up(db, names)
+    pairs = [facts.check_pair(first, second) for first, second in combinations(names, 2)]
     return [pair for pair in pairs if pair.level not in ("none_listed", "unknown")]
 
 
@@ -133,7 +135,7 @@ async def build_summary(db: AsyncSession, patient: User) -> SummaryOut:
         to_day=last_day,
         grid=medicines.build_grid(patient_medicines, logs, first_day, last_day, meals),
         medicines=totals,
-        pairs=cautions_between([medicine.name for medicine in current]),
+        pairs=await cautions_between(db, [medicine.name for medicine in current]),
         questions=await list_questions(db, patient.id),
         symptoms=await list_symptoms(db, patient.id),
         visits=await list_visits(db, patient.id),

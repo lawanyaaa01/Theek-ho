@@ -10,7 +10,7 @@ const looks: Record<SafetyFlag["level"], { label: string; className: string }> =
   serious: { label: "Stop and check", className: "bg-hibiscus text-white" },
   ask: { label: "Ask first", className: "bg-tangerine text-ink" },
   gap: { label: "Leave a gap", className: "bg-marigold text-ink" },
-  unknown: { label: "Not checked", className: "bg-jamun-light text-ink" },
+  unknown: { label: "Check by hand", className: "bg-jamun-light text-ink" },
   mild: { label: "Usually fine", className: "bg-leaf-light text-ink" },
 };
 

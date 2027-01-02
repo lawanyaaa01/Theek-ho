@@ -10,6 +10,7 @@ from sqlalchemy.ext.asyncio import AsyncSession
 from app.models import Medicine, Paper
 from app.schemas import SafetyFlag
 from app.services import catalog, medicines, profiles
+from app.services.drug_facts import DrugFacts, look_up
 
 LEVEL_ORDER = ["serious", "ask", "gap", "unknown", "mild"]
 AMOUNT = re.compile(r"^(\d+(?:\.\d+)?)\s*(mg|mcg|g)$", re.IGNORECASE)
@@ -32,7 +33,9 @@ async def hospitals_by_medicine(db: AsyncSession, patient_id: UUID) -> dict[UUID
     return {medicine_id: hospital for medicine_id, hospital in rows}
 
 
-def find_allergy_flags(names: list[str], allergies: list[str]) -> list[SafetyFlag]:
+def find_allergy_flags(
+    facts: DrugFacts, names: list[str], allergies: list[str]
+) -> list[SafetyFlag]:
     return [
         SafetyFlag(
             kind="allergy",
@@ -43,29 +46,48 @@ def find_allergy_flags(names: list[str], allergies: list[str]) -> list[SafetyFla
         )
         for name in names
         for allergy in allergies
-        if catalog.belongs_to_allergy(name, allergy)
+        if facts.belongs_to_allergy(name, allergy)
     ]
 
 
-def find_unlisted_flags(names: list[str]) -> list[SafetyFlag]:
-    return [
-        SafetyFlag(
-            kind="not_in_list",
-            level="unknown",
-            medicines=[name],
-            why="It is not in our list, so we could not check it.",
-            action="Check it by hand, or ask a pharmacist.",
+def find_unlisted_flags(facts: DrugFacts, names: list[str]) -> list[SafetyFlag]:
+    """Says plainly what was not checked, so that no warning never looks like "safe"."""
+    flags = []
+    for name in names:
+        medicine = facts.find(name)
+        if medicine.catalog_key:
+            continue
+        if not medicine.ingredients:
+            why = "It is not in our list, so we could not check it."
+        elif medicine.has_clash_list:
+            why = (
+                f"It contains {' and '.join(medicine.ingredients)}. We looked for clashes, "
+                "but have no food notes and did not check every allergy family."
+            )
+        else:
+            why = (
+                f"It contains {' and '.join(medicine.ingredients)}. "
+                "We have no full list of clashes for it."
+            )
+        flags.append(
+            SafetyFlag(
+                kind="not_in_list",
+                level="unknown",
+                medicines=[name],
+                why=why,
+                action="Check it by hand, or ask a pharmacist.",
+            )
         )
-        for name in names
-        if catalog.find_medicine_key(name) is None
-    ]
+    return flags
 
 
-def find_same_ingredient_flag(new_name: str, current: Medicine, hospital: str) -> SafetyFlag | None:
-    new_key = catalog.find_medicine_key(new_name)
+def find_same_ingredient_flag(
+    facts: DrugFacts, new_name: str, current: Medicine, hospital: str
+) -> SafetyFlag | None:
+    new_ingredients = facts.find(new_name).ingredients
     is_same = (
-        new_key == current.catalog_key
-        if new_key
+        bool(set(new_ingredients) & set(facts.find(current.name).ingredients))
+        if new_ingredients
         else catalog.simplify(new_name) == catalog.simplify(current.name)
     )
     if not is_same:
@@ -86,9 +108,9 @@ def find_same_ingredient_flag(new_name: str, current: Medicine, hospital: str) -
 
 
 def find_pair_flag(
-    first: str, second: str, current: Medicine | None = None, hospital: str = ""
+    facts: DrugFacts, first: str, second: str, current: Medicine | None = None, hospital: str = ""
 ) -> SafetyFlag | None:
-    pair = catalog.check_pair(first, second)
+    pair = facts.check_pair(first, second)
     if pair.level in ("none_listed", "unknown"):
         return None
     return SafetyFlag(
@@ -117,17 +139,19 @@ async def check_new_medicines(
         for medicine in await medicines.current_medicines(db, patient_id)
         if medicine.id not in replaces
     ]
-    flags = find_allergy_flags(names, profile.allergies) + find_unlisted_flags(names)
+    everything = [*names, *profile.allergies, *(medicine.name for medicine in staying)]
+    facts = await look_up(db, everything)
+    flags = find_allergy_flags(facts, names, profile.allergies) + find_unlisted_flags(facts, names)
     for name in names:
         for current in staying:
             hospital = hospitals.get(current.id, "")
-            flag = find_same_ingredient_flag(name, current, hospital) or find_pair_flag(
-                name, current.name, current, hospital
+            flag = find_same_ingredient_flag(facts, name, current, hospital) or find_pair_flag(
+                facts, name, current.name, current, hospital
             )
             if flag:
                 flags.append(flag)
     for first, second in combinations(names, 2):
-        if flag := find_pair_flag(first, second):
+        if flag := find_pair_flag(facts, first, second):
             flags.append(flag)
     return sort_flags(flags)
 
@@ -138,11 +162,12 @@ async def check_current_medicines(db: AsyncSession, patient_id: UUID) -> list[Sa
     hospitals = await hospitals_by_medicine(db, patient_id)
     current = await medicines.current_medicines(db, patient_id)
     names = [medicine.name for medicine in current]
-    flags = find_allergy_flags(names, profile.allergies) + find_unlisted_flags(names)
+    facts = await look_up(db, [*names, *profile.allergies])
+    flags = find_allergy_flags(facts, names, profile.allergies) + find_unlisted_flags(facts, names)
     for first, second in combinations(current, 2):
         hospital = hospitals.get(second.id, "")
-        flag = find_same_ingredient_flag(first.name, second, hospital) or find_pair_flag(
-            first.name, second.name, second, hospital
+        flag = find_same_ingredient_flag(facts, first.name, second, hospital) or find_pair_flag(
+            facts, first.name, second.name, second, hospital
         )
         if flag:
             flags.append(flag)
